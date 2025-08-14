@@ -1,0 +1,43 @@
+
+.flex {
+    display: flex; 
+    flex-wrap: wrap;
+}
+
+
+.Nestify-app {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 20px;
+  background-color: rgb(231, 225, 229);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+
+.cart-pointer {
+  display: flex;
+  align-items: center; 
+  cursor: pointer;
+}
+
+
+.cart-icon-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+
+.cart-count {
+  position: absolute;
+  top: 26px;
+  right: 52px ;
+  font-size: small;
+}
+ .cart-text{
+  padding-bottom: 10px;
+ }
